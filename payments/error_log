@@ -1,0 +1,15 @@
+[17-Jul-2024 13:51:37 Asia/Tehran] PHP Warning:  Undefined array key "price" in /home/amirhos1/public_html/melogap/payments/verify.php on line 27
+[01-Aug-2024 11:53:06 Asia/Tehran] PHP Warning:  Undefined array key "price" in /home/amirhos1/public_html/melogap/payments/verify.php on line 27
+[01-Aug-2024 11:53:06 Asia/Tehran] PHP Warning:  file_get_contents(../config/config.json): Failed to open stream: No such file or directory in /home/amirhos1/public_html/melogap/payments/verify.php on line 42
+[01-Aug-2024 11:53:06 Asia/Tehran] PHP Warning:  file_get_contents(../config/setting.json): Failed to open stream: No such file or directory in /home/amirhos1/public_html/melogap/payments/verify.php on line 43
+[01-Aug-2024 11:53:06 Asia/Tehran] PHP Warning:  Trying to access array offset on null in /home/amirhos1/public_html/melogap/payments/verify.php on line 44
+[01-Aug-2024 11:53:06 Asia/Tehran] PHP Warning:  Trying to access array offset on null in /home/amirhos1/public_html/melogap/payments/verify.php on line 45
+[01-Aug-2024 11:53:07 Asia/Tehran] PHP Warning:  Attempt to read property "code" on array in /home/amirhos1/public_html/melogap/payments/verify.php on line 47
+[01-Aug-2024 12:03:44 Asia/Tehran] PHP Warning:  Undefined array key "price" in /home/amirhos1/public_html/melogap/payments/verify.php on line 27
+[01-Aug-2024 12:03:44 Asia/Tehran] PHP Warning:  Undefined variable $SETTING in /home/amirhos1/public_html/melogap/payments/verify.php on line 44
+[01-Aug-2024 12:03:44 Asia/Tehran] PHP Warning:  Trying to access array offset on null in /home/amirhos1/public_html/melogap/payments/verify.php on line 44
+[01-Aug-2024 12:03:44 Asia/Tehran] PHP Warning:  Undefined variable $SETTING in /home/amirhos1/public_html/melogap/payments/verify.php on line 45
+[01-Aug-2024 12:03:44 Asia/Tehran] PHP Warning:  Trying to access array offset on null in /home/amirhos1/public_html/melogap/payments/verify.php on line 45
+[01-Aug-2024 12:03:45 Asia/Tehran] PHP Warning:  Attempt to read property "code" on array in /home/amirhos1/public_html/melogap/payments/verify.php on line 47
+[01-Aug-2024 12:06:21 Asia/Tehran] PHP Warning:  Undefined array key "price" in /home/amirhos1/public_html/melogap/payments/verify.php on line 28
+[01-Aug-2024 12:06:21 Asia/Tehran] PHP Warning:  Attempt to read property "code" on array in /home/amirhos1/public_html/melogap/payments/verify.php on line 48
